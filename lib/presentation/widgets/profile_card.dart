@@ -19,15 +19,10 @@ class ProfileCard extends StatelessWidget {
               radius: 54,
               backgroundColor: Theme.of(
                 context,
-              ).colorScheme.primary.withValues(alpha: 0.1),
-              child: CircleAvatar(
+              ).colorScheme.primary.withOpacity(0.1),
+              child: const CircleAvatar(
                 radius: 48,
-                backgroundColor: Theme.of(context).colorScheme.primary,
-                child: const Icon(
-                  Icons.person_rounded,
-                  size: 52,
-                  color: Colors.white,
-                ),
+                backgroundImage: AssetImage('assets/image2.jpg'),
               ),
             ),
             const SizedBox(height: 24),
@@ -57,7 +52,7 @@ class ProfileCard extends StatelessWidget {
             ),
 
             const SizedBox(height: 16),
-            const Divider(height: 1),
+            Divider(height: 1, color: Colors.grey[200]),
             const SizedBox(height: 16),
 
             // Email Info Row

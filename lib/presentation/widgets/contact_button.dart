@@ -29,16 +29,17 @@ class ContactButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return FilledButton.icon(
+    return ElevatedButton.icon(
       onPressed: () => _showSnackBar(context),
       icon: const Icon(Icons.send_rounded, size: 18),
       label: const Text(
         'Contact Me',
         style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
       ),
-      style: FilledButton.styleFrom(
+      style: ElevatedButton.styleFrom(
         padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+        elevation: 2,
       ),
     );
   }
